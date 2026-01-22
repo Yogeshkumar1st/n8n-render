@@ -1,10 +1,11 @@
+# Use official n8n Docker image
 FROM n8nio/n8n:latest
 
-# Optional: working directory
+# Set working directory
 WORKDIR /home/node/.n8n
 
-# Expose port
+# Expose default n8n port
 EXPOSE 5678
 
-# Start command
-CMD ["n8n", "start"]
+# Start n8n
+CMD ["n8n", "start", "--tunnel"]
